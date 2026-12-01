@@ -8,10 +8,10 @@
     "bun": ">=1.4"
   },
   "scripts": {
-    "dev": "vite",
+    "dev": "vite --port 4510 --strictPort --host 127.0.0.1",
     "build": "tsc && vite build",
     "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
-    "preview": "vite preview"
+    "preview": "vite preview --port 4610 --strictPort --host 127.0.0.1"
   },
   "dependencies": {
     "@fontsource/barlow-condensed": "^5.3.0",

@@ -23,3 +23,11 @@ bun run lint
 - `.impeccable/` contains the Impeccable surface brief, concept evidence, and review artifacts.
 
 The focal chamber is code-native Canvas 2D, pauses when off-screen, and preserves a static composition when reduced motion is requested.
+
+## Named localhost
+
+Start the local Portless proxy with `portless proxy start --unprivileged`. Register each alias once.
+
+Run `portless alias preview.portfolio 4610`, then `bun run build && bun run preview`. Open [http://preview.portfolio.localhost](http://preview.portfolio.localhost).
+
+Run `portless alias portfolio 4510`, then `bun run dev`. Open [http://portfolio.localhost](http://portfolio.localhost).
